@@ -22,9 +22,9 @@ body {
 ================================ */
 .app-container {
   width: 100%;
-  max-width: 390px;
+  max-width: 430px;
   background-color: #0A0F1E;
-  min-height: 100vh;
+  min-height: 110vh;
   padding: 20px 16px 40px;
 }
 
