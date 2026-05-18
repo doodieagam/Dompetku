@@ -3,12 +3,15 @@
 DompetKu adalah aplikasi dompet digital sederhana berbasis **HTML, CSS, dan JavaScript** dengan tampilan modern seperti mobile banking / e-wallet.  
 Project ini dibuat untuk latihan frontend dan implementasi UI aplikasi keuangan digital.
 
+🔗 https://dompetku-olive.vercel.app
+
+
 ## ✨ Features
 
 - 💰 Tampilan saldo digital
 - 🔄 Transfer dana
 - ➕ Top up saldo
-- 📷 Scan QR Code
+- 📷 Scan QR Code without camera
 - 📜 Riwayat transaksi
 - 📊 Ringkasan pemasukan & pengeluaran
 - 🎨 Modern dark UI
