@@ -1,0 +1,492 @@
+/* ================================
+   RESET & BASE
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+/* ================================
+   APP CONTAINER
+================================ */
+.app-container {
+  width: 100%;
+  max-width: 390px;
+  background-color: #0A0F1E;
+  min-height: 100vh;
+  padding: 20px 16px 40px;
+}
+
+
+/* ================================
+   SISTEM HALAMAN
+================================ */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.greeting {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.username {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #6C63FF;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ================================
+   BALANCE CARD
+================================ */
+.balance-card {
+  background: linear-gradient(135deg, #1E3A8A, #4C1D95);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.balance-label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 6px;
+}
+
+.balance-amount {
+  font-size: 32px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.card-number {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 2px;
+}
+
+
+/* ================================
+   QUICK ACTIONS
+================================ */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  font-family: sans-serif;
+}
+
+.action-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background-color: rgba(108, 99, 255, 0.2);
+  color: #818CF8;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.action-btn:hover .action-icon {
+  background-color: rgba(108, 99, 255, 0.35);
+}
+
+
+/* ================================
+   TRANSACTIONS
+================================ */
+.section-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 12px;
+}
+
+.tx-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.08);
+}
+
+.tx-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.tx-income {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34D399;
+}
+
+.tx-expense {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #F87171;
+}
+
+.tx-info {
+  flex: 1;
+}
+
+.tx-name {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tx-date {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 3px;
+}
+
+.tx-amount {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.income { color: #34D399; }
+.expense { color: #F87171; }
+
+
+/* ================================
+   PAGE HEADER (halaman kedua dst)
+================================ */
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-top: 8px;
+}
+
+.page-header h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.btn-back {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.btn-back:hover {
+  color: #fff;
+}
+
+
+/* ================================
+   FORM
+================================ */
+.form-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-body label,
+.form-label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.form-body input {
+  background: rgba(255, 255, 255, 0.07);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #ffffff;
+  outline: none;
+  font-family: sans-serif;
+  transition: border-color 0.2s;
+}
+
+.form-body input:focus {
+  border-color: rgba(108, 99, 255, 0.5);
+}
+
+.form-body input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6C63FF, #4F46E5);
+  border: none;
+  border-radius: 14px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+  cursor: pointer;
+  margin-top: 8px;
+  font-family: sans-serif;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+
+/* ================================
+   PESAN ERROR & SUKSES
+================================ */
+.pesan-error {
+  font-size: 13px;
+  color: #F87171;
+  display: none;
+  padding: 10px 14px;
+  background: rgba(239, 68, 68, 0.1);
+  border-radius: 10px;
+}
+
+.pesan-sukses {
+  font-size: 13px;
+  color: #34D399;
+  display: none;
+  padding: 10px 14px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 10px;
+}
+
+.pesan-error.tampil,
+.pesan-sukses.tampil {
+  display: block;
+}
+
+
+/* ================================
+   TOP UP CHIP
+================================ */
+.topup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.topup-chip {
+  background: rgba(255, 255, 255, 0.07);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.topup-chip:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.topup-chip.selected {
+  background: rgba(99, 102, 241, 0.2);
+  border-color: rgba(99, 102, 241, 0.5);
+  color: #818CF8;
+}
+
+
+/* ================================
+   QR CODE
+================================ */
+.qr-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.qr-desc {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.qr-box {
+  width: 180px;
+  height: 180px;
+  background: #fff;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.qr-id {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.qr-note {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.3);
+  text-align: center;
+}
+
+
+/* ================================
+   FILTER RIWAYAT
+================================ */
+.filter-wrap {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filter-btn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 0.5px solid rgba(255, 255, 255, 0.15);
+  background: none;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  font-family: sans-serif;
+  transition: all 0.2s;
+}
+
+.filter-btn.active {
+  background: rgba(108, 99, 255, 0.2);
+  border-color: rgba(108, 99, 255, 0.5);
+  color: #818CF8;
+}
+
+
+/* ================================
+   RINGKASAN
+================================ */
+.ringkasan {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ringkasan-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.ringkasan-label {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 4px;
+}
+
+.ringkasan-nilai {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 375px) {
+  .balance-amount {
+    font-size: 22px;
+  }
+
+  .quick-actions {
+    gap: 6px;
+  }
+
+  .action-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .action-btn {
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 600px) {
+  body {
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .app-container {
+    min-height: auto;
+    border-radius: 40px;
+    margin: 2rem auto;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+  }
+}

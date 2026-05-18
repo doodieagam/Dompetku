@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DompetKu</title>
+  <meta name="description" content="DompetKu — Dompet digital untuk transfer, top up, dan kelola keuangan lebih mudah">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- ==============================
+         HALAMAN 1: Home / Dashboard
+    ============================== -->
+    <div class="page active" id="page-home">
+
+      <header class="header">
+        <div class="header-left">
+          <p class="greeting">Selamat pagi,</p>
+          <h1 class="username">Budi Santoso</h1>
+        </div>
+        <div class="avatar">BS</div>
+      </header>
+
+      <div class="balance-card">
+        <p class="balance-label">Total Saldo</p>
+        <h2 class="balance-amount">Rp 0</h2>
+        <p class="card-number">**** **** **** 4821</p>
+      </div>
+
+      <div class="quick-actions">
+        <button class="action-btn" data-target="page-transfer">
+          <span class="action-icon">↑</span>
+          <span>Transfer</span>
+        </button>
+        <button class="action-btn" data-target="page-topup">
+          <span class="action-icon">+</span>
+          <span>Top Up</span>
+        </button>
+        <button class="action-btn" data-target="page-scan">
+          <span class="action-icon">▣</span>
+          <span>Scan QR</span>
+        </button>
+        <button class="action-btn" data-target="page-riwayat">
+          <span class="action-icon">≡</span>
+          <span>Riwayat</span>
+        </button>
+      </div>
+
+      <section class="transactions" id="home-list">
+        <h3 class="section-title">Transaksi Terakhir</h3>
+      </section>
+
+    </div>
+
+
+    <!-- ==============================
+         HALAMAN 2: Transfer
+    ============================== -->
+    <div class="page" id="page-transfer">
+
+      <div class="page-header">
+        <button class="btn-back" data-target="page-home">← Kembali</button>
+        <h2>Transfer Dana</h2>
+      </div>
+
+      <div class="form-body">
+        <label>Nomor / ID Penerima</label>
+        <input type="text" id="input-penerima" placeholder="Masukkan nomor atau ID">
+
+        <label>Jumlah Transfer</label>
+        <input type="number" id="input-jumlah" placeholder="0">
+
+        <p class="pesan-error" id="error-transfer"></p>
+        <p class="pesan-sukses" id="sukses-transfer"></p>
+
+        <button class="btn-primary" id="btn-transfer">Lanjutkan Transfer</button>
+      </div>
+
+    </div>
+
+
+    <!-- ==============================
+         HALAMAN 3: Top Up
+    ============================== -->
+    <div class="page" id="page-topup">
+
+      <div class="page-header">
+        <button class="btn-back" data-target="page-home">← Kembali</button>
+        <h2>Top Up Saldo</h2>
+      </div>
+
+      <div class="form-body">
+        <p class="form-label">Pilih nominal</p>
+        <div class="topup-grid">
+          <div class="topup-chip">Rp 50.000</div>
+          <div class="topup-chip">Rp 100.000</div>
+          <div class="topup-chip">Rp 200.000</div>
+          <div class="topup-chip">Rp 500.000</div>
+          <div class="topup-chip">Rp 1.000.000</div>
+          <div class="topup-chip">Rp 2.000.000</div>
+        </div>
+
+        <p class="pesan-error" id="error-topup"></p>
+        <p class="pesan-sukses" id="sukses-topup"></p>
+
+        <button class="btn-primary" id="btn-topup">Top Up Sekarang</button>
+      </div>
+
+    </div>
+
+
+    <!-- ==============================
+         HALAMAN 4: Scan QR
+    ============================== -->
+    <div class="page" id="page-scan">
+
+      <div class="page-header">
+        <button class="btn-back" data-target="page-home">← Kembali</button>
+        <h2>QR Code Saya</h2>
+      </div>
+
+      <div class="qr-wrap">
+        <p class="qr-desc">Tunjukkan QR ini untuk menerima pembayaran</p>
+        <div class="qr-box">
+          <!-- QR Code SVG sederhana -->
+          <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" width="150" height="150">
+            <rect width="150" height="150" fill="#fff"/>
+            <rect x="10" y="10" width="50" height="50" fill="none" stroke="#0A0F1E" stroke-width="4"/>
+            <rect x="20" y="20" width="30" height="30" fill="#0A0F1E"/>
+            <rect x="90" y="10" width="50" height="50" fill="none" stroke="#0A0F1E" stroke-width="4"/>
+            <rect x="100" y="20" width="30" height="30" fill="#0A0F1E"/>
+            <rect x="10" y="90" width="50" height="50" fill="none" stroke="#0A0F1E" stroke-width="4"/>
+            <rect x="20" y="100" width="30" height="30" fill="#0A0F1E"/>
+            <rect x="70" y="10" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="70" y="30" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="70" y="50" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="70" y="70" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="90" y="70" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="110" y="70" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="130" y="70" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="70" y="90" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="90" y="90" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="110" y="110" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="70" y="110" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="130" y="110" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="90" y="130" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="110" y="130" width="10" height="10" fill="#0A0F1E"/>
+            <rect x="70" y="130" width="10" height="10" fill="#0A0F1E"/>
+          </svg>
+        </div>
+        <p class="qr-id">ID: DIGI-48210-BS</p>
+        <p class="qr-note">Scan QR di atas untuk transfer ke akun kamu</p>
+      </div>
+
+    </div>
+
+
+    <!-- ==============================
+         HALAMAN 5: Riwayat
+    ============================== -->
+    <div class="page" id="page-riwayat">
+
+      <div class="page-header">
+        <button class="btn-back" data-target="page-home">← Kembali</button>
+        <h2>Riwayat Transaksi</h2>
+      </div>
+
+      <div class="filter-wrap">
+        <button class="filter-btn active" data-filter="semua">Semua</button>
+        <button class="filter-btn" data-filter="income">Pemasukan</button>
+        <button class="filter-btn" data-filter="expense">Pengeluaran</button>
+      </div>
+
+      <div class="ringkasan">
+        <div class="ringkasan-item">
+          <p class="ringkasan-label">Total Masuk</p>
+          <p class="ringkasan-nilai income" id="total-masuk">Rp 0</p>
+        </div>
+        <div class="ringkasan-item">
+          <p class="ringkasan-label">Total Keluar</p>
+          <p class="ringkasan-nilai expense" id="total-keluar">Rp 0</p>
+        </div>
+      </div>
+
+      <section class="transactions" id="riwayat-list">
+        <h3 class="section-title">Semua Transaksi</h3>
+      </section>
+
+    </div>
+
+  </div><!-- end app-container -->
+
+  <script src="app.js"></script>
+</body>
+</html>
